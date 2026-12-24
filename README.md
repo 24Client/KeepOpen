@@ -1,27 +1,18 @@
-# PolyTime
+# KeepOpen
 
-[![Modrinth downloads](https://img.shields.io/modrinth/dt/m3kNp1iP?style=flat&logo=modrinth&label=Modrinth&color=1bd96a)](https://modrinth.com/mod/polytime)
-[![CurseForge downloads](https://img.shields.io/curseforge/dt/1148000?style=flat&logo=curseforge&label=CurseForge&color=f16436)](https://www.curseforge.com/minecraft/mc-mods/polytime)
+A lightweight Minecraft 1.8.9 (Ornithe + OneConfig) mod that keeps open chat drafts and safe client-side menus across world changes and server switches.
 
-PolyTime changes the time of day you see, without touching the server's actual time.
+## Features
 
-![Time slider](.github/images/slider.gif)
+- **Keep Chat Open on World Change:** Preserves your in-progress chat text, cursor position, and text selection across world changes and `DownloadingTerrainScreen`, automatically reopening chat once the new world loads.
+- **Keep Client Menus Open on World Change:** Restores allowlisted safe client-side menus (OneConfig/Polyfrost UI, pause menu, options, video settings, controls, sounds, language, resource packs) while strictly blocking server-backed container/inventory, death, disconnect, and title screens.
 
-- Pick any time of day with a slider
-- Move the time forward and back with `]` and `[` (rebindable)
-- Use your real local time (sunrise and sunset match where you live)
-- Show the real moon phase too
+## Requirements
 
-![Time keybinds](.github/images/keys.gif)
+- Minecraft 1.8.9 on Ornithe
+- OneConfig v1
+- Fabric Language Kotlin
 
-## Supported versions
+## Credits
 
-- Minecraft 1.8.9 on Ornithe.
-- Minecraft 1.21.1, 1.21.11, and 26.1-26.3 on Fabric.
-
-PolyTime needs [OneConfig](https://modrinth.com/mod/oneconfig) and Fabric Language Kotlin.
-
-## Support
-
-- Report bugs and ask questions on the [Polyfrost Discord](https://polyfrost.org/discord).
-- Check [Polyfrost Status](https://status.polyfrost.org/) if a Polyfrost service is down.
+Build template scaffolded from [Polyfrost/PolyTime](https://github.com/Polyfrost/PolyTime) (GPL-3.0).

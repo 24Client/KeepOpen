@@ -29,4 +29,4 @@ stonecutter {
     }
 }
 
-rootProject.name = "PolyTime"
+rootProject.name = "KeepOpen"

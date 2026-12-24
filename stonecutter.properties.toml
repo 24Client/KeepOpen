@@ -1,18 +1,14 @@
-mod.id = "polytime"
-mod.name = "PolyTime"
+mod.id = "keepopen"
+mod.name = "KeepOpen"
 mod.group = "org.polyfrost"
-mod.version = "1.3.6"
+mod.version = "1.0.0"
 
 deps.fabric_loader = "0.19.3"
 deps.oneconfig = "1.11.2"
-deps.suncalc = "0.1.0"
 deps.junit = "6.1.3"
 deps.errorprone = "2.51.0"
 
 loomx.loom_version = "1.19-SNAPSHOT"
-
-publish.modrinth = "m3kNp1iP"
-publish.curseforge = "1148000"
 
 ["1.8.9"]
 mod.mc_compat = "1.8.9"

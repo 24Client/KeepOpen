@@ -32,9 +32,6 @@ val ploceus = if (isOrnithe) {
     null
 }
 
-val bundleOnly by configurations.creating
-configurations.implementation.get().extendsFrom(bundleOnly)
-
 val modid: String = sc.properties["mod.id"]
 val modname: String = sc.properties["mod.name"]
 val modversion: String = sc.properties["mod.version"]
@@ -108,8 +105,6 @@ dependencies {
 
     modImplementation("net.fabricmc:fabric-loader:$loaderversion")
     modImplementation("org.polyfrost.oneconfig:$mcversion-$loader:$oneconfigversion")
-
-    bundleOnly("dev.deftu:commons-suncalc:${sc.properties.get<String>("deps.suncalc")}")
 
     testImplementation("org.junit.jupiter:junit-jupiter:${sc.properties.get<String>("deps.junit")}")
     testImplementation("net.fabricmc:fabric-loader-junit:$loaderversion")
@@ -200,10 +195,6 @@ tasks {
 
     jar {
         inputs.property("archivesName", base.archivesName)
-
-        from({
-            bundleOnly.map { file -> if (file.isDirectory) file else zipTree(file) }
-        })
 
         from(rootProject.file("LICENSE")) {
             rename { "${it}_${inputs.properties["archivesName"]}" }

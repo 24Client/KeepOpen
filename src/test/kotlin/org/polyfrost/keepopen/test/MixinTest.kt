@@ -1,4 +1,4 @@
-package org.polyfrost.polytime.test
+package org.polyfrost.keepopen.test
 
 //? if > 1.8.9
 import net.minecraft.SharedConstants
@@ -14,10 +14,6 @@ import org.spongepowered.asm.mixin.MixinEnvironment
 import org.spongepowered.asm.mixin.MixinEnvironment.Option
 import org.spongepowered.asm.mixin.transformer.IMixinTransformer
 
-/**
- * Audits mixins for validity without launching a full Minecraft client
- * Inspired by [Skyblocker](https://github.com/SkyblockerMod/Skyblocker)
- */
 class MixinTest {
 
     companion object {
@@ -44,8 +40,6 @@ class MixinTest {
             IMixinTransformer::class.java,
             environment.activeTransformer,
         )
-        // dev refmap remapping retries failed selectors without the descriptor so bad
-        // selectors resolve by name alone, disable it to match production strictness
         environment.setOption(Option.REFMAP_REMAP, false)
         environment.audit()
     }

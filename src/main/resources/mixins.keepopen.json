@@ -1,0 +1,18 @@
+{
+    "required": true,
+    "compatibilityLevel": "JAVA_8",
+    "minVersion": "0.8",
+    "package": "org.polyfrost.keepopen.mixin",
+    "refmap": "mixins.keepopen.refmap.json",
+    "verbose": true,
+    "client": [
+        "accessor.ChatScreenAccessor",
+        "Mixin_ChatScreen",
+        "Mixin_ClientPlayNetworkHandler",
+        "Mixin_LocalClientPlayerEntity",
+        "Mixin_Minecraft"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}
